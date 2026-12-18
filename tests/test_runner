@@ -1,0 +1,11 @@
+#!/bin/sh
+# This is a basic test runner script for the async-event-server
+
+# Build the project
+make
+
+# Run unit tests
+make test
+
+# Run integration tests
+make integration-test

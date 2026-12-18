@@ -1,0 +1,12 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#define MAX_CONNECTIONS 1024
+#define MAX_EVENTS 1024
+
+#define MAX_HEADER_SIZE 1024
+#define MAX_LINE_SIZE 8192
+
+#define BACKLOG 100
+
+#endif // CONFIG_H
